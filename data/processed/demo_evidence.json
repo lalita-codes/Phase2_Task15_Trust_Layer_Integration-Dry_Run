@@ -1,0 +1,24 @@
+{
+    "example_offer_verification": {
+        "offer_id": "OFF0001",
+        "verification_status": "Verified",
+        "trust_score": 100
+    },
+    "explanation": {
+        "trust_status": "Trusted",
+        "risks": [
+            "No trust risks detected"
+        ]
+    },
+    "metrics": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0
+    },
+    "edge_cases_tested": [
+        "Invalid signature detection",
+        "Missing verification data",
+        "Empty verification records",
+        "Tampered offer detection"
+    ]
+}
